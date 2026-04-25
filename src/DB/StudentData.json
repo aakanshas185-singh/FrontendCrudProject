@@ -1,0 +1,54 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Akku",
+      "age": 21,
+      "phone": 2345678998,
+      "city": "Dewas",
+      "gender": "Female",
+      "email": "akku123@gmail.com",
+      "address": "vijay nagar"
+    },
+    {
+      "id": "2",
+      "name": "Ayush",
+      "age": 22,
+      "phone": 5545678998,
+      "city": "Indore",
+      "gender": "Male",
+      "email": "ayush123@gmail.com",
+      "address": "palasiya"
+    },
+    {
+      "id": "3",
+      "name": "Shreya",
+      "age": 23,
+      "phone": 8845678998,
+      "city": "Satna",
+      "gender": "Female",
+      "email": "shreya123@gmail.com",
+      "address": "whatever"
+    },
+    {
+      "id": "4",
+      "name": "Vishu",
+      "age": 20,
+      "phone": 7745678998,
+      "city": "jabalpur",
+      "gender": "Female",
+      "email": "vishu123@gmail.com",
+      "address": "whatever"
+    },
+    {
+      "id": "5",
+      "name": "Aryan",
+      "age": "23",
+      "phone": "2345678898",
+      "city": "whatever",
+      "gender": "1",
+      "email": "aryan123@gmail.com",
+      "address": "whatever"
+    }
+  ]
+}
